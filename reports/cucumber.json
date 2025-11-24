@@ -1,0 +1,332 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "add-items,-sort,-checkout-end-to-end;add-multiple-items-to-cart-and-complete-checkout",
+        "keyword": "Scenario",
+        "line": 8,
+        "name": "Add multiple items to cart and complete checkout",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I open the saucedemo application",
+            "match": {
+              "location": "features\\step_definitions\\steps.ts:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1123001700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "I login with username \"standard_user\" and password \"secret_sauce\"",
+            "match": {
+              "location": "features\\step_definitions\\steps.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1663566499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "I add items with names \"Sauce Labs Backpack\" and \"Sauce Labs Bike Light\" to cart",
+            "match": {
+              "location": "features\\step_definitions\\steps.ts:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 85809499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I go to the cart and proceed to checkout",
+            "match": {
+              "location": "features\\step_definitions\\steps.ts:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 107730000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I fill checkout information with firstName \"John\" lastName \"Doe\" postalCode \"4000\"",
+            "match": {
+              "location": "features\\step_definitions\\steps.ts:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 101015399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should complete the order and see the confirmation",
+            "match": {
+              "location": "features\\step_definitions\\steps.ts:40"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 54423500
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 57221300
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@e2e",
+            "line": 7
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "add-items,-sort,-checkout-end-to-end;sort-products-by-price-low-to-high-and-verify-sort",
+        "keyword": "Scenario",
+        "line": 15,
+        "name": "Sort products by price low to high and verify sort",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I open the saucedemo application",
+            "match": {
+              "location": "features\\step_definitions\\steps.ts:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 990265999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "I login with username \"standard_user\" and password \"secret_sauce\"",
+            "match": {
+              "location": "features\\step_definitions\\steps.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1807784199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "I sort products by \"Price (low to high)\"",
+            "match": {
+              "location": "features\\step_definitions\\steps.ts:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 528547300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "products should be sorted by ascending price",
+            "match": {
+              "location": "features\\step_definitions\\steps.ts:51"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9768099
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 59679400
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@sortproducts",
+            "line": 14
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "add-items,-sort,-checkout-end-to-end",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Add items, sort, checkout end-to-end",
+    "tags": [],
+    "uri": "features\\checkout.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-and-basic-flows-on-saucedemo;successful-login-with-valid-credentials",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Successful login with valid credentials",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I open the saucedemo application",
+            "match": {
+              "location": "features\\step_definitions\\steps.ts:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1084012799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "I login with username \"standard_user\" and password \"secret_sauce\"",
+            "match": {
+              "location": "features\\step_definitions\\steps.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1650486400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "I should see the products page",
+            "match": {
+              "location": "features\\step_definitions\\steps.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7451800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 60076499
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@validlogin",
+            "line": 6
+          },
+          {
+            "name": "@smoke",
+            "line": 6
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-and-basic-flows-on-saucedemo;failed-login-with-invalid-credentials",
+        "keyword": "Scenario",
+        "line": 12,
+        "name": "Failed login with invalid credentials",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I open the saucedemo application",
+            "match": {
+              "location": "features\\step_definitions\\steps.ts:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1003087900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 13,
+            "name": "I login with username \"invalid_user\" and password \"wrong\"",
+            "match": {
+              "location": "features\\step_definitions\\steps.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4602542799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 14,
+            "name": "I should see an authentication error",
+            "match": {
+              "location": "features\\step_definitions\\steps.ts:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10018300
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 77436299
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@invalidlogin",
+            "line": 11
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-and-basic-flows-on-saucedemo",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login and basic flows on saucedemo",
+    "tags": [],
+    "uri": "features\\login.feature"
+  }
+]

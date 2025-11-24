@@ -1,0 +1,13 @@
+{
+  "theme": "bootstrap",
+  "jsonFile": "reports/cucumber.json",
+  "output": "reports/cucumber-html-report/report.html",
+  "reportSuiteAsScenarios": true,
+  "launchReport": true,
+  "metadata": {
+    "App Version": "1.0.0",
+    "Test Environment": "Sauce Demo (https://www.saucedemo.com)",
+    "Browser": "Playwright",
+    "Platform": "Cross-platform"
+  }
+}

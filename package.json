@@ -1,0 +1,29 @@
+{
+  "name": "playwright-bdd-pom-westpac",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript + POM + Cucumber BDD for saucedemo",
+  "scripts": {
+    "install:playwright": "npx playwright install",
+    "test:playwright": "npx playwright test",
+
+    "clean-reports": "rimraf reports && mkdir reports",
+
+    "test:cucumber:all": "npm run clean-reports && npx cucumber-js --require-module ts-node/register --require features/support/**/*.ts --require features/step_definitions/**/*.ts --format json:reports/cucumber.json --publish-quiet features && node generate-html-report.js",
+
+    "test:cucumber:tagged": "npm run clean-reports && npx cucumber-js --tags \"${TAG}\" --require-module ts-node/register --require features/support/**/*.ts --require features/step_definitions/**/*.ts --format json:reports/cucumber.json --publish-quiet features && node generate-html-report.js",
+
+    "test:all": "npm run install:playwright && npm run test:cucumber:all && npm run test:playwright",
+
+    "report:cucumber": "node generate-html-report.js",
+    "report:playwright": "echo 'Playwright report generated under playwright-report' || true"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^9.0.0",
+    "@playwright/test": "^1.40.0",
+    "playwright": "^1.40.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^4.9.5",
+    "cucumber-html-reporter": "^5.5.0",
+    "rimraf": "^5.0.0"
+  }
+}
